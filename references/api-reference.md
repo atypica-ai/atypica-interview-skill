@@ -4,7 +4,7 @@ Every tool of the MCP server at `https://atypica.ai/mcp/interview`, with its inp
 
 ## Conventions
 
-**Transport and sign-in.** Streamable HTTP, JSON-RPC 2.0, at `https://atypica.ai/mcp/interview`. Send `Authorization: Bearer atypica_…`, an API key from https://atypica.ai/account/api-keys. It acts as the account the user signed in as (a personal account or a team member) and spends that account's credits. A missing or invalid key is HTTP 401.
+**Transport and sign-in.** Streamable HTTP, JSON-RPC 2.0, at `https://atypica.ai/mcp/interview`. Send `Authorization: Bearer atypica_…`, an API key from https://atypica.ai/account/api-keys. It acts as the account the user signed in as (a personal account or a team member) and spends that account's Token Credits. A missing or invalid key is HTTP 401.
 
 **Results.** Every tool returns `content` (one text block, for clients that read only text) and, on success, `structuredContent` (the JSON below). Both are made from the tool's declared `outputSchema`, which `tools/list` returns; no field outside it is sent. A failure is a normal result with `isError: true` and one sentence in the text, not a JSON-RPC error:
 
@@ -240,7 +240,7 @@ Output:
 
 ### atypica_interview_generate_stats
 
-Starts aggregating the answers per question. It runs in the background for 30–90 seconds and uses the account's credits; read the result with `atypica_interview_get_stats`.
+Starts aggregating the answers per question. It runs in the background for 30–90 seconds and uses the account's Token Credits; read the result with `atypica_interview_get_stats`.
 
 Input:
 

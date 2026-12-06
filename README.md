@@ -21,9 +21,9 @@ AI-conducted human interviews at scale through MCP protocol. Create structured q
 
 ### Usage & Billing
 
-- Interview operations consume atypica.ai token credits
-- Token usage tracked per user account
-- Check usage at https://atypica.ai/account/tokens
+- Interview operations consume atypica.ai Token Credits
+- Token Credits usage tracked per user account
+- Check usage at https://atypica.ai/account/token-credits
 
 ## Installation
 
